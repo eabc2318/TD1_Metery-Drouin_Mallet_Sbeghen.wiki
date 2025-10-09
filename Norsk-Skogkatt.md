@@ -5,7 +5,7 @@ Le Norsk Skogkatt à grande taille et possède des poils mi-long lui procurant d
 
 ![image](Black_and_white_Norwegian_Forest_Cat.jpg)
 
-<img src=Black_and_white_Norwegian_Forest_Cat.jpg>
+<img src=Black_and_white_Norwegian_Forest_Cat>
 
 # Origines
 
