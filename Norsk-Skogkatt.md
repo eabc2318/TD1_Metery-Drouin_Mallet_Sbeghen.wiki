@@ -5,6 +5,8 @@ Le Norsk Skogkatt à grande taille et possède des poils mi-long lui procurant d
 
 ![image](Black_and_white_Norwegian_Forest_Cat.jpg)
 
+<img src=Black_and_white_Norwegian_Forest_Cat.jpg>
+
 # Origines
 
 Cette race fût peut-être ramené par les Vikings de leur voyage vers la mer Caspienne.
