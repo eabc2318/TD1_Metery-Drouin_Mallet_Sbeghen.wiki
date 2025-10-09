@@ -1,6 +1,6 @@
 == Le Roux ==
 
-![](https://github.com/eabc2318/blob/main/TD1_Metery-Drouin_Mallet_Sbeghen/chatroux.jpg)
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Cat_December_2005-1.jpg/500px-Cat_December_2005-1.jpg" alt="ginger"/>
 
 (image d'un chat roux)
 
@@ -14,7 +14,7 @@
 === Origines ===
 : On fait également référence à ce chat par le biais de appellation « chat de gouttière ». En effet on les retrouve généralement en Europe, et ces derniers n'ont pas de race à proprement parlé,
 
-[[File:chatgouttiere.jpg|thumb|ginger]]
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rsgranne_-_Cats_cats_cats%21_%28Arrow_Rock%2C_Missouri%2C_20050703%29_03_%28by-sa%29.jpg/500px-Rsgranne_-_Cats_cats_cats%21_%28Arrow_Rock%2C_Missouri%2C_20050703%29_03_%28by-sa%29.jpg" alt="chatgouttiere"/>
 
 === Sources ===
 * Wikipédia | Le chat roux
