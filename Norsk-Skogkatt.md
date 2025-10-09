@@ -15,7 +15,7 @@ On peut aussi retrouver cette race en France ainsi qu'au Royaume-Uni.
 
 Le norvégien est très populaire en Norvège et en [Suède](https://fr.wikipedia.org/wiki/Su%C3%A8de). Il est également apprécié dans le reste de l'Europe. Depuis [2003](https://fr.wikipedia.org/wiki/2003), le norvégien compte parmi les dix premières races les plus populaires selon le [Livre officiel des origines félines](https://fr.wikipedia.org/wiki/Livre_officiel_des_origines_f%C3%A9lines). La race est cependant en déclin, puisqu'elle est lentement passée de la cinquième place à la huitième entre 2003 et 2015.
 
-![Une autre image du chat Norsk Skogkatt](https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/JJF-_Norwegian_Forest_Cat_in_the_snow?raw=true)
+![Une autre image du chat Norsk Skogkatt](https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/JJF-_Norwegian_Forest_Cat_in_the_snow.png?raw=true)
 
 # Sources
 
