@@ -14,7 +14,9 @@
 === Origines ===
 : On fait également référence à ce chat par le biais de appellation « chat de gouttière ». En effet on les retrouve généralement en Europe, et ces derniers n'ont pas de race à proprement parlé, car il est le produit de générations de chats de différentes races croisées entre elles.
 
-<img src="https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/gouttiere.jpg?raw=true" alt="gouttiere"/>
+<img src="https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/chatgouttieredansgouttiere.jpg?raw=true" alt="gouttiere"/>
+
+(image d'un chat de gouttière dans une gouttière)
 
 === Sources ===
 * Wikipédia | Le chat roux
