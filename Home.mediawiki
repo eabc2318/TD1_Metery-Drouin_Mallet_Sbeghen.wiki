@@ -2,7 +2,15 @@
 
 [[Chat]]
 
-==  [[Le chat roux |Le chat roux ]] ==
-=== level 2 ===
-==== level 3 ====
-====== level 4 ======
+== Table of Contents ==
+* [[Le chat roux|Le chat roux]]
+* [[Page2|Title shown for Page 2]]
+* [[Le Shynx | Le Shynx]]
+
+
+= [[Le chat roux|Le chat roux]] =
+== [[Le chat roux|Le chat roux]] ==
+=== [[Le chat roux|Le chat roux]] ===
+= =
+
+
