@@ -1,1 +1,13 @@
-shynx
+
+== Le Shynx ==
+
+''Le shynx ressemble a une escalope''
+
+<img src="https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/chat_home.jpg" alt="chat_pouce_home>
+
+
+
+== Table des matières==
+* [[Le chat roux|Le chat roux]]
+* [[Norsk Skogkatt|Norsk Skogkatt]]
+* [[Le Shynx | Le Shynx]]
