@@ -1,1 +1,16 @@
-= Titre =
+== Le Roux ==
+
+<img width="500" height="346" alt="image" src="https://github.com/user-attachments/assets/a029b41c-7af9-40e2-a6ad-8b20ee98f392" />
+
+(image d'un chat roux)
+
+=== Description ===
+: Le chat roux, aussi appelé Ginger, est un chat dont la [[https://fr.wikipedia.org/wiki/Robe_(chat)|robe]] est entièrement orange. Ce type de chat est très très apprécié auprès des amateurs de [[https://fr.wikipedia.org/wiki/Felidae|félins]] domestiques. Par ailleurs, ces derniers, tout comme les humains, peuvent être dotés de tâches de rousseur. Or ces dernières apparaitront noires sur ces derniers.
+
+: Pour qu'un chat mâle soit roux, il suffit qu'un de ses parents le soit pour qu'il ait une chance de l'être. Pour une femelle, ses deux parents doivent l'être. Cela provient du gêne O qui « code l'apparition » de poils roux.
+
+: Finalement, il y a une confusion à éviter entre le chat roux et le chat rubigineux, qui est un type de chat avec une fourrure ressemblant à celle d'un léopard, et dont la couleur peut mener à s'y méprendre avec le chat roux.
+
+=== Origines ===
+: Le pelage roux de ces chats est causé par un pigment que l'on retrouve aussi
+
