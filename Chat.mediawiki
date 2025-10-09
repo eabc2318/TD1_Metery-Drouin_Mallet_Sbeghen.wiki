@@ -4,7 +4,7 @@
 
 ''Le chat est un animal tout mignon que tout le monde aime''
 
-<img src="https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/chat_home.jpg" alt="chat_pouce_home>
+[["https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/chat_home.jpg" | thumbs | chat]]
 
 
 
