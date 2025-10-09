@@ -2,7 +2,7 @@
 
 [[Chat]]
 
-== level 1 ==
+==  [[Le chat roux |Le chat roux ]] ==
 === level 2 ===
 ==== level 3 ====
 ====== level 4 ======
