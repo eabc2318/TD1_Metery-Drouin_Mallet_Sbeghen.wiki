@@ -3,7 +3,7 @@
 Le [Norsk Skogkatt](https://fr.wikipedia.org/wiki/Norv%C3%A9gien_(chat)) est une race de chat originaire des forêts norvégiennes, il est aussi appelés le Norvégien.
 Le Norsk Skogkatt à grande taille et possède des poils mi-long lui procurant donc une épaisse fourrure.
 
-![](Black_and_white_Norwegian_Forest_Cat.jpg)
+![](https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/Black_and_white_Norwegian_Forest_Cat.jpg?raw=true)
 
 # Origines
 
