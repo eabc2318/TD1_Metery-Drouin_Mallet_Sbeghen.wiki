@@ -3,7 +3,7 @@
 
 ''Le shynx ressemble a une escalope''
 
-<img src="https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/shynxhome.jpg" alt="shynx_top>
+<img src="https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/shynxtop.jpg" alt="shynx_top>
 
 
 
