@@ -4,7 +4,7 @@
 
 ''Le chat est un animal tous mignon que tous le monde aime''
 
-<img width="350" height="500" altsrc="https://i.kym-cdn.com/photos/images/original/002/783/896/200.gif">
+[[File:chat_home.jpg|thumb|chat pouce]]
 
 == Table des matières==
 * [[Le chat roux|Le chat roux]]
