@@ -1,6 +1,10 @@
 [https://www.mediawiki.org/wiki/Cheatsheet]
 
-[[Chat]]
+== Chat ==
+
+''Le chat est un animal tous mignon que tous le monde aime''
+
+<img src="https://i.kym-cdn.com/photos/images/original/002/783/896/200.gif">
 
 == Table des matières==
 * [[Le chat roux|Le chat roux]]
