@@ -10,3 +10,6 @@ Le Norsk Skogkatt à grande taille et possède des poils mi-long lui procurant d
 Cette race fût peut-être ramené par les Vikings de leur voyage vers la mer Caspienne.
 Elle est également issue de la selection naturelle à cause du climat très froid des pays scandinaves.
 On peut aussi retrouver cette race en France ainsi qu'au Royaume-Uni.
+
+# Popularité
+
