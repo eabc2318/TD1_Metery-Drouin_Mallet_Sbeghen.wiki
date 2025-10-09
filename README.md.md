@@ -1,8 +1,6 @@
 # Présentation 
 
-**test**
+Ce wiki présente plusieurs espèces de chat différentes
 
--salut$-salut
--salut
+# Liste des pages des chats présentés
 
-# autre test
