@@ -4,7 +4,9 @@
 
 ''Le chat est un animal tous mignon que tous le monde aime''
 
-[[File:chat_home.jpg|thumb|chat pouce]]
+![[File:https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/chat_home.jpg|thumb|chat pouce]]
+
+
 
 == Table des matières==
 * [[Le chat roux|Le chat roux]]
