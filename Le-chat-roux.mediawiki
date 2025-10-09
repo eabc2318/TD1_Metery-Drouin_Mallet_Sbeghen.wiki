@@ -1,6 +1,6 @@
 == Le Roux ==
 
-<img width="500" height="346" alt="image" src="https://github.com/user-attachments/assets/a029b41c-7af9-40e2-a6ad-8b20ee98f392" />
+[[File:Example.jpg|thumb|Caption text]]
 
 (image d'un chat roux)
 
