@@ -1,11 +1,17 @@
-[https://www.mediawiki.org/wiki/Cheatsheet]
-
 == Chat ==
 
-''Le chat est un animal tout mignon que tout le monde aime''
+'' Felis catus ''
+
+
+[[https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/allcat%20(1).jpg| thumbs | chat]]
+
+=== Présentation === 
+
+
+: Le chat domestique (Felis catus) est un mammifère carnivore agile et souple, connu pour sa remarquable capacité à chasser et à grimper. Il possède un corps compact avec des griffes rétractiles et des sens très développés, notamment une ouïe fine, une vue perçante adaptée à la pénombre, et un odorat puissant. Son pelage et sa taille varient énormément selon les races et les lignées, allant du poil court au poil long, et de petits à grands gabarits. Ce compagnon apprécié de l’homme est généralement indépendant tout en étant capable d’attacher un fort lien affectif avec ses propriétaires. Le chat est un animal territorial, silencieux dans ses déplacements, capable de sauter plusieurs fois sa taille et de courir assez vite, jusqu’à environ 40-50 km/h sur de courtes distances.
+
 
 [[https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/chat_home.jpg | thumbs | chat]]
-
 
 
 == Table des matières==
@@ -13,6 +19,9 @@
 * [[Norsk Skogkatt|Norsk Skogkatt]]
 * [[Le Shynx | Le Shynx]]
 
-
+=== Sources ===
+* Wikipédia | Le chat 
+* Peluche kingdom
+* Petrebels
 
 
