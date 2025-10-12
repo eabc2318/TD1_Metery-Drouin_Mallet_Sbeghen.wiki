@@ -1,13 +1,41 @@
 
 == Le Shynx ==
 
-''Le shynx ressemble a une escalope''
+''Felis catus''
 
-[[https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/shynxtop.jpg| thumbs | shynx top]]
+[[https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/sphynxtopold.jpg| thumbs | shynx top]]
+
+(image d'un sphynx)
 
 
 
-== Table des matières==
-* [[Le chat roux|Le chat roux]]
-* [[Norsk Skogkatt|Norsk Skogkatt]]
-* [[Le Shynx | Le Shynx]]
+
+(image d'un chat roux)
+
+=== Description ===
+: Le Sphynx est un chat sans poils à la peau nue souvent plissée, chaude au toucher et parfois recouverte d’un fin duvet. Sa morphologie est athlétique avec un corps musclé, une tête triangulaire aux grandes oreilles et de grands yeux en forme de citron. 
+
+: Il existe dans une grande variété de couleurs et motifs sur sa peau.
+
+: Son caractère est très affectueux et sociable, il est connu pour sa nature câline et son besoin constant d’attention. C’est un « chat velcro » qui aime suivre ses propriétaires partout, dormir avec eux et se blottir contre eux, à la recherche de chaleurhttps://www.anicura.fr. Il est aussi très joueur, curieux, et s’entend bien avec d’autres animaux et enfants.
+
+: Il est sensible aux températures, aimant la chaleur mais sujet aux coups de soleil du fait de son absence de poils. Il faut donc lui offrir un intérieur chaud et le protéger en été
+
+[[https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/sphynxhood%20(1).jpg | thumbs | shynx top]]
+
+=== Origines ===
+
+: Contrairement a ce que l'on pourrait penser le Sphynx est apparu en 1966 à Toronto (Canada) suite à une mutation génétique naturelle détectée dans une portée de chats domestiques. Il a été développé par croisements contrôlés avec des chats à poil court et des chats sans poils pour garantir une race saine. Cette race a été reconnue officiellement dans les années 2000 par plusieurs associations félines internationales. Sa forme et aspect rappellent les chats représentés sur des hiéroglyphes égyptiens, d’où son nom
+
+
+
+
+[[https://github.com/eabc2318/TD1_Metery-Drouin_Mallet_Sbeghen/blob/main/photos_wiki/chaton%20sphynx.jpg| thumbs | shynx chaton]]
+
+(image d'un chaton shynx)
+
+=== Sources ===
+* Wikipédia - Sphynx
+* Vetocanis
+* Vetocanis
+
